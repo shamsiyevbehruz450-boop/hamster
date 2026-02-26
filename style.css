@@ -1,0 +1,134 @@
+  * { margin:0; padding:0; box-sizing:border-box; }
+    body {
+      height: 100vh;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    h1 {
+      font-size: 2.8rem;
+      margin-bottom: 10px;
+      text-shadow: 0 0 20px #ffeb3b;
+      color: #ffeb3b;
+    }
+    #score {
+      font-size: 5.5rem;
+      font-weight: bold;
+      margin: 10px 0 20px;
+      text-shadow: 0 0 30px #000;
+    }
+    #energy-bar {
+      width: 90%;
+      max-width: 380px;
+      height: 40px;
+      background: #1a1a2e;
+      border-radius: 20px;
+      overflow: hidden;
+      border: 3px solid #333;
+      margin: 15px 0;
+    }
+    #energy-fill {
+      height: 100%;
+      background: linear-gradient(90deg, #00ff9d, #39ff14);
+      transition: width 0.35s ease;
+    }
+    #hamster {
+      font-size: 220px;
+      cursor: pointer;
+      user-select: none;
+      transition: transform 0.1s;
+      filter: drop-shadow(0 15px 30px rgba(0,0,0,0.7));
+    }
+    #hamster:active {
+      transform: scale(0.82);
+    }
+    .nav {
+      margin-top: 30px;
+      display: flex;
+      gap: 20px;
+    }
+    .nav button {
+      padding: 14px 38px;
+      font-size: 1.3rem;
+      border: none;
+      border-radius: 50px;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.5);
+    }
+    #shopBtn    { background: #f39c12; }
+    #statsBtn   { background: #3498db; }
+    #shopBtn:hover   { background: #e67e22; }
+    #statsBtn:hover  { background: #2980b9; }
+
+    /* Do'kon oynasi */
+    #modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.85);
+      justify-content: center;
+      align-items: center;
+      z-index: 100;
+    }
+    .modal-content {
+      background: #0f1a2e;
+      padding: 30px;
+      border-radius: 20px;
+      width: 92%;
+      max-width: 460px;
+      max-height: 85vh;
+      overflow-y: auto;
+      border: 2px solid #444;
+    }
+    .close {
+      float: right;
+      font-size: 2.5rem;
+      cursor: pointer;
+      color: #aaa;
+    }
+    .close:hover { color: white; }
+    .upgrade {
+      background: #1c2a44;
+      padding: 20px;
+      margin: 20px 0;
+      border-radius: 15px;
+    }
+    .upgrade h3 { color: #39ff14; margin-bottom: 10px; }
+    button.upgrade-btn {
+      width: 100%;
+      padding: 14px;
+      margin-top: 12px;
+      background: #27ae60;
+      color: white;
+      border: none;
+      border-radius: 12px;
+      font-size: 1.15rem;
+      cursor: pointer;
+    }
+    button.upgrade-btn:disabled {
+      background: #555;
+      cursor: not-allowed;
+    }
+
+    /* +X animatsiyasi */
+    .plus {
+      position: absolute;
+      font-size: 3.2rem;
+      font-weight: bold;
+      color: #ffeb3b;
+      text-shadow: 0 0 15px #000;
+      pointer-events: none;
+      animation: floatUp 1.3s forwards;
+      z-index: 10;
+    }
+    @keyframes floatUp {
+      0% { transform: translateY(0) scale(1);   opacity: 1; }
+      100% { transform: translateY(-160px) scale(1.6); opacity: 0; }
+    }

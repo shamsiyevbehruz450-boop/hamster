@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hamster Kombat - Bitta Fayl</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Hamster Kombat</h1>
+  <div id="score">0</div>
+
+  <div id="energy-bar">
+    <div id="energy-fill"></div>
+  </div>
+
+  <div id="hamster">🐹</div>
+
+  <div class="nav">
+    <button id="shopBtn">Do'kon 🛒</button>
+    <button id="statsBtn">Statistika</button>
+  </div>
+
+  <!-- Do'kon modal -->
+  <div id="modal">
+    <div class="modal-content">
+      <span class="close">×</span>
+      <h2 style="text-align:center; color:#ffeb3b;">Do'kon</h2>
+
+      <div class="upgrade">
+        <h3>Kuch (Tap Power)</h3>
+        <p>Hozir: <b id="powerVal">1</b></p>
+        <p>Narx: <b id="powerPriceVal">15</b></p>
+        <button class="upgrade-btn" id="buyPower">Sotib olish</button>
+      </div>
+
+      <div class="upgrade">
+        <h3>Energiya sig'imi</h3>
+        <p>Hozir: <b id="maxEnergyVal">100</b></p>
+        <p>Narx: <b id="maxPriceVal">60</b></p>
+        <button class="upgrade-btn" id="buyMax">Sotib olish</button>
+      </div>
+
+      <div class="upgrade">
+        <h3>Toldirish tezligi</h3>
+        <p>Hozir: <b id="regenVal">1.0</b> /s</p>
+        <p>Narx: <b id="regenPriceVal">250</b></p>
+        <button class="upgrade-btn" id="buyRegen">Sotib olish</button>
+      </div>
+    </div>
+  </div>
+<script src="js.js"></script>
+  
+</body>
+</html>
